@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ReelEstate Studio — Reel Templates That Actually Sell Homes</title>
+<meta name="description" content="CapCut and Canva templates for realtors. Make listing Reels in under 5 minutes. Free 5-hook PDF for subscribers.">
+<meta name="theme-color" content="#1E3A8A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --brand: #1E3A8A;
+    --brand-dark: #152a63;
+    --accent: #F59E0B;
+    --accent-dark: #D97706;
+    --cream: #FEFCF6;
+    --gray-50: #F9FAFB;
+    --gray-100: #F3F4F6;
+    --gray-200: #E5E7EB;
+    --gray-500: #6B7280;
+    --gray-700: #374151;
+    --gray-900: #111827;
+    --success: #10B981;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--gray-900);
+    line-height: 1.6;
+    background: var(--cream);
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3 { font-family: 'Playfair Display', Georgia, serif; font-weight: 900; line-height: 1.15; color: var(--gray-900); }
+  img, svg { max-width: 100%; display: block; }
+  .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+  a { color: var(--brand); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  /* Nav */
+  nav.top {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(254,252,246,0.95); backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--gray-200);
+    padding: 16px 0;
+  }
+  nav.top .container { display: flex; align-items: center; justify-content: space-between; }
+  .logo {
+    font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 900;
+    color: var(--brand); text-decoration: none; letter-spacing: -0.01em;
+  }
+  .logo .dot { color: var(--accent); }
+  .nav-links { display: flex; gap: 28px; align-items: center; }
+  .nav-links a { color: var(--gray-700); font-weight: 500; font-size: 15px; }
+  .nav-links a:hover { color: var(--brand); text-decoration: none; }
+  .btn-nav {
+    background: var(--brand); color: #fff !important; padding: 10px 20px;
+    border-radius: 8px; font-weight: 600; font-size: 14px;
+    transition: all 0.2s; border: 0; cursor: pointer;
+  }
+  .btn-nav:hover { background: var(--brand-dark); text-decoration: none !important; }
+
+  /* Hero */
+  .hero { padding: 72px 0 48px; }
+  .hero-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 56px; align-items: center; }
+  .eyebrow {
+    display: inline-block; background: #FEF3C7; color: var(--accent-dark);
+    padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 600;
+    letter-spacing: 0.02em; margin-bottom: 20px;
+  }
+  .hero h1 { font-size: clamp(36px, 4.5vw, 56px); letter-spacing: -0.02em; margin-bottom: 20px; }
+  .hero h1 em { font-style: italic; color: var(--brand); }
+  .hero p.sub { font-size: 19px; color: var(--gray-700); margin-bottom: 32px; max-width: 520px; }
+  .form-card {
+    background: #fff; border-radius: 16px; padding: 32px;
+    box-shadow: 0 20px 40px -15px rgba(30,58,138,0.2), 0 0 0 1px rgba(30,58,138,0.08);
+  }
+  .form-card h3 { font-size: 22px; margin-bottom: 8px; color: var(--brand); }
+  .form-card .sub { color: var(--gray-500); font-size: 14px; margin-bottom: 22px; }
+  .form-field { margin-bottom: 14px; }
+  .form-field input {
+    width: 100%; padding: 14px 16px; border: 2px solid var(--gray-200); border-radius: 10px;
+    font-size: 16px; font-family: inherit; transition: border 0.2s;
+  }
+  .form-field input:focus { outline: none; border-color: var(--brand); }
+  .btn-primary {
+    width: 100%; padding: 16px; border: 0; border-radius: 10px;
+    background: var(--brand); color: #fff; font-size: 16px; font-weight: 700;
+    cursor: pointer; transition: all 0.2s; font-family: inherit;
+  }
+  .btn-primary:hover { background: var(--brand-dark); transform: translateY(-1px); }
+  .trust { margin-top: 16px; font-size: 13px; color: var(--gray-500); text-align: center; }
+
+  /* Preview mockup */
+  .mockup-col { position: relative; }
+  .phone-mockup {
+    background: var(--brand); border-radius: 32px; padding: 10px; width: 280px;
+    margin: 0 auto; box-shadow: 0 30px 60px -20px rgba(30,58,138,0.4);
+    aspect-ratio: 9/16;
+  }
+  .phone-screen {
+    background: linear-gradient(135deg, #1e3a8a 0%, #3730a3 100%);
+    border-radius: 24px; height: 100%; position: relative; overflow: hidden;
+    display: flex; flex-direction: column; justify-content: space-between; padding: 40px 20px 24px;
+  }
+  .hook-text {
+    font-family: 'Playfair Display', serif; font-weight: 900; color: #fff;
+    font-size: 28px; line-height: 1.1; letter-spacing: -0.02em;
+    text-shadow: 0 4px 24px rgba(0,0,0,0.3);
+  }
+  .phone-caption {
+    color: #fff; font-size: 12px; opacity: 0.9; font-weight: 500;
+    background: rgba(0,0,0,0.3); padding: 8px 12px; border-radius: 8px; backdrop-filter: blur(8px);
+  }
+
+  /* Trust bar */
+  .trust-bar {
+    background: #fff; border-top: 1px solid var(--gray-200); border-bottom: 1px solid var(--gray-200);
+    padding: 28px 0; margin-top: 24px;
+  }
+  .trust-bar .row {
+    display: flex; justify-content: space-around; gap: 32px; flex-wrap: wrap;
+    font-size: 14px; color: var(--gray-500); font-weight: 500;
+  }
+  .trust-bar .row strong { color: var(--brand); }
+
+  /* Sections */
+  section { padding: 72px 0; }
+  section h2 { font-size: clamp(30px, 3.5vw, 44px); text-align: center; margin-bottom: 16px; letter-spacing: -0.01em; }
+  section .lead {
+    text-align: center; font-size: 18px; color: var(--gray-500);
+    max-width: 640px; margin: 0 auto 48px;
+  }
+
+  /* Problem */
+  .problem { background: var(--gray-50); }
+  .three-col {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px;
+  }
+  .card {
+    background: #fff; padding: 32px 28px; border-radius: 16px;
+    border: 1px solid var(--gray-200);
+  }
+  .card .icon {
+    width: 48px; height: 48px; background: #FEF3C7; color: var(--accent-dark);
+    border-radius: 12px; display: flex; align-items: center; justify-content: center;
+    font-weight: 900; font-size: 22px; margin-bottom: 20px; font-family: 'Playfair Display', serif;
+  }
+  .card h3 { font-size: 20px; margin-bottom: 10px; }
+  .card p { color: var(--gray-500); font-size: 15px; }
+
+  /* Products */
+  .products-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+  }
+  .product {
+    background: #fff; border-radius: 16px; overflow: hidden;
+    border: 1px solid var(--gray-200); transition: transform 0.2s, box-shadow 0.2s;
+    display: flex; flex-direction: column;
+  }
+  .product:hover { transform: translateY(-4px); box-shadow: 0 20px 40px -15px rgba(0,0,0,0.1); }
+  .product-image {
+    aspect-ratio: 1/1; background: linear-gradient(135deg, var(--brand) 0%, #3730a3 100%);
+    color: #fff; display: flex; align-items: center; justify-content: center;
+    font-family: 'Playfair Display', serif; font-weight: 900; font-size: 28px; text-align: center;
+    padding: 20px; line-height: 1.15;
+  }
+  .product.alt .product-image {
+    background: linear-gradient(135deg, #F59E0B 0%, #D97706 100%);
+  }
+  .product.bundle .product-image {
+    background: linear-gradient(135deg, #0F172A 0%, #1E3A8A 100%);
+  }
+  .product-body { padding: 24px; flex: 1; display: flex; flex-direction: column; }
+  .product h3 { font-size: 18px; margin-bottom: 8px; font-family: 'Inter', sans-serif; font-weight: 700; }
+  .product p.what { color: var(--gray-500); font-size: 14px; margin-bottom: 16px; flex: 1; }
+  .product .price-row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+  .product .price { font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 900; color: var(--brand); }
+  .product .price small { font-size: 14px; font-weight: 500; color: var(--gray-500); }
+  .btn-outline {
+    border: 2px solid var(--brand); color: var(--brand) !important; padding: 8px 16px;
+    border-radius: 8px; font-weight: 600; font-size: 14px;
+    transition: all 0.2s; background: transparent; cursor: pointer;
+  }
+  .btn-outline:hover { background: var(--brand); color: #fff !important; text-decoration: none !important; }
+  .badge-best {
+    position: absolute; top: 16px; right: 16px; background: var(--accent);
+    color: #fff; font-size: 11px; font-weight: 700; padding: 4px 10px;
+    border-radius: 999px; letter-spacing: 0.04em;
+  }
+  .product { position: relative; }
+
+  /* How it works */
+  .how { background: #fff; }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+  .step { text-align: center; }
+  .step-num {
+    width: 64px; height: 64px; margin: 0 auto 20px;
+    background: var(--brand); color: #fff;
+    font-family: 'Playfair Display', serif; font-size: 28px; font-weight: 900;
+    border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  }
+  .step h3 { font-size: 22px; margin-bottom: 10px; }
+  .step p { color: var(--gray-500); font-size: 15px; }
+
+  /* FAQ */
+  .faq { background: var(--gray-50); }
+  .faq-list { max-width: 800px; margin: 0 auto; }
+  details {
+    background: #fff; border: 1px solid var(--gray-200); border-radius: 12px;
+    padding: 20px 24px; margin-bottom: 14px; cursor: pointer;
+  }
+  details summary {
+    font-weight: 600; font-size: 17px; list-style: none;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  details summary::-webkit-details-marker { display: none; }
+  details summary::after {
+    content: "+"; font-size: 24px; color: var(--brand); font-weight: 400;
+    transition: transform 0.2s;
+  }
+  details[open] summary::after { content: "−"; }
+  details p { margin-top: 14px; color: var(--gray-700); line-height: 1.7; font-size: 15px; }
+
+  /* Final CTA */
+  .cta-final {
+    background: var(--brand); color: #fff; text-align: center; padding: 72px 0;
+  }
+  .cta-final h2 { color: #fff; font-size: clamp(30px, 3.5vw, 44px); margin-bottom: 12px; }
+  .cta-final p { color: rgba(255,255,255,0.85); font-size: 18px; margin-bottom: 32px; max-width: 560px; margin-left: auto; margin-right: auto; }
+  .cta-final .form-inline { max-width: 480px; margin: 0 auto; display: flex; gap: 10px; }
+  .cta-final .form-inline input {
+    flex: 1; padding: 14px 18px; border: 0; border-radius: 10px; font-size: 16px; font-family: inherit;
+  }
+  .cta-final .form-inline button {
+    padding: 14px 24px; background: var(--accent); color: #111; font-weight: 700;
+    border: 0; border-radius: 10px; cursor: pointer; font-size: 15px; font-family: inherit;
+    transition: background 0.2s;
+  }
+  .cta-final .form-inline button:hover { background: var(--accent-dark); color: #fff; }
+
+  /* Footer */
+  footer { background: var(--gray-900); color: var(--gray-500); padding: 48px 0 32px; }
+  footer .row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+  footer .logo { color: #fff; }
+  footer .logo .dot { color: var(--accent); }
+  footer a { color: var(--gray-500); font-size: 14px; }
+  footer a:hover { color: #fff; }
+  footer .links { display: flex; gap: 24px; }
+  footer .fine { font-size: 12px; margin-top: 24px; opacity: 0.5; text-align: center; }
+
+  /* Responsive */
+  @media (max-width: 820px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 40px; }
+    .mockup-col { order: -1; }
+    .phone-mockup { width: 220px; }
+    .three-col, .products-grid, .steps { grid-template-columns: 1fr; }
+    .nav-links a:not(.btn-nav) { display: none; }
+    section { padding: 48px 0; }
+    .cta-final .form-inline { flex-direction: column; }
+  }
+
+  /* Success modal */
+  .toast {
+    position: fixed; top: 24px; right: 24px; background: var(--success); color: #fff;
+    padding: 16px 22px; border-radius: 12px; font-weight: 600; font-size: 15px;
+    box-shadow: 0 12px 32px rgba(16,185,129,0.3);
+    transform: translateX(calc(100% + 40px)); transition: transform 0.3s ease;
+    z-index: 200;
+  }
+  .toast.show { transform: translateX(0); }
+</style>
+</head>
+<body>
+
+<!-- Nav -->
+<nav class="top">
+  <div class="container">
+    <a href="#" class="logo">ReelEstate<span class="dot">.</span>Studio</a>
+    <div class="nav-links">
+      <a href="#products">Shop</a>
+      <a href="#how">How it works</a>
+      <a href="#faq">FAQ</a>
+      <a href="#cta" class="btn-nav">Get free hooks</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">FOR REAL ESTATE AGENTS</span>
+        <h1>Listing Reels that <em>actually sell homes</em> — in under 5 minutes.</h1>
+        <p class="sub">CapCut and Canva templates for realtors. Drop in your footage, swap the text, export. No designer, no videographer, no $2,000 retainer.</p>
+
+        <div class="form-card" id="cta">
+          <h3>Free: 5 Listing Reel Hooks</h3>
+          <p class="sub">The exact hooks that drive saves, shares, and inquiries. Delivered to your inbox in 60 seconds.</p>
+          <form id="leadForm">
+            <div class="form-field">
+              <input type="text" placeholder="Your first name" required name="name">
+            </div>
+            <div class="form-field">
+              <input type="email" placeholder="you@yourrealestate.com" required name="email">
+            </div>
+            <button type="submit" class="btn-primary">Send me the 5 hooks →</button>
+            <p class="trust">No spam. One welcome email and optional updates.</p>
+          </form>
+        </div>
+      </div>
+
+      <div class="mockup-col">
+        <div class="phone-mockup">
+          <div class="phone-screen">
+            <div class="hook-text">The reel that sold a $1.2M home in 9 days.</div>
+            <div class="phone-caption">Template: Luxury Listing Reel Pack</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Trust bar -->
+<div class="trust-bar">
+  <div class="container">
+    <div class="row">
+      <span><strong>10+</strong> CapCut templates</span>
+      <span><strong>40+</strong> Canva templates</span>
+      <span><strong>&lt;5 min</strong> per Reel</span>
+      <span><strong>100%</strong> instant delivery</span>
+    </div>
+  </div>
+</div>
+
+<!-- Problem -->
+<section class="problem">
+  <div class="container">
+    <h2>Every realtor knows this cycle.</h2>
+    <p class="lead">You get a new listing. You know you should post more. Then you open Instagram, stare at the editor for 40 minutes, and post nothing. Or you post something that looks nothing like your brand. Sound familiar?</p>
+
+    <div class="three-col">
+      <div class="card">
+        <div class="icon">1</div>
+        <h3>You don't have time to design</h3>
+        <p>Showings, inspections, client calls. Editing a Reel from scratch eats an hour you don't have.</p>
+      </div>
+      <div class="card">
+        <div class="icon">2</div>
+        <h3>Your posts look off-brand</h3>
+        <p>Random fonts, random colors, random pacing. Each listing Reel looks like it came from a different agent.</p>
+      </div>
+      <div class="card">
+        <div class="icon">3</div>
+        <h3>Your Reels don't convert</h3>
+        <p>Views without saves, saves without DMs, DMs without showings. The content exists; the pipeline doesn't.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Products -->
+<section id="products">
+  <div class="container">
+    <h2>The shop.</h2>
+    <p class="lead">Three product tiers. Pick one, pick all three. Every template is tested on real listings before it's shipped.</p>
+
+    <div class="products-grid">
+      <div class="product">
+        <div class="product-image">Luxury Listing Reel Pack</div>
+        <div class="product-body">
+          <h3>Tier 1 — 10 CapCut Templates</h3>
+          <p class="what">Luxury-market reel templates. Fast cuts, clean type, sold-sign energy. Works on mobile CapCut.</p>
+          <div class="price-row">
+            <span class="price">$27</span>
+            <a href="#" class="btn-outline">View on Etsy</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="product alt">
+        <div class="product-image">Open House &amp; Just-Sold Kit</div>
+        <div class="product-body">
+          <h3>Tier 2 — 40 Canva Templates</h3>
+          <p class="what">Open house invites, just-sold celebrations, buyer tips, testimonial graphics. One brand system, all categories.</p>
+          <div class="price-row">
+            <span class="price">$37</span>
+            <a href="#" class="btn-outline">View on Etsy</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="product bundle">
+        <span class="badge-best">BEST VALUE</span>
+        <div class="product-image">Complete Realtor Social Kit</div>
+        <div class="product-body">
+          <h3>Tier 3 — The Bundle</h3>
+          <p class="what">Tier 1 + Tier 2 + Story pack + 50 Viral Hooks swipe file + lifetime updates. Save 50% vs. buying separately.</p>
+          <div class="price-row">
+            <span class="price">$67 <small>was $131</small></span>
+            <a href="#" class="btn-outline">View on Etsy</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- How it works -->
+<section class="how" id="how">
+  <div class="container">
+    <h2>Three steps. Under 5 minutes.</h2>
+    <p class="lead">From raw listing footage to polished Reel, without touching a timeline.</p>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h3>Import the template</h3>
+        <p>One tap in CapCut. The template opens with all transitions, text placeholders, and music pre-built.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h3>Drop your footage</h3>
+        <p>Replace the placeholder clips with your walkthrough footage. Swap text to your listing details.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h3>Export &amp; post</h3>
+        <p>Hit export. Post to Instagram, TikTok, and Pinterest. Done in under 5 minutes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="container">
+    <h2>Questions.</h2>
+    <p class="lead">Everything realtors ask before buying.</p>
+
+    <div class="faq-list">
+      <details>
+        <summary>Do I need to pay for CapCut or Canva?</summary>
+        <p>No. The free version of both works for every template in the shop. Canva Pro unlocks extra fonts but isn't required.</p>
+      </details>
+      <details>
+        <summary>How are the files delivered?</summary>
+        <p>Instantly. Within seconds of your purchase, you'll get an email with either (a) a CapCut share-link that opens the template directly in your app, or (b) a Canva link that copies the template into your Canva account.</p>
+      </details>
+      <details>
+        <summary>Can I use these for multiple listings?</summary>
+        <p>Yes. You can reuse every template across as many of your own listings as you want. You cannot resell the templates or share them with other agents — that violates the single-user commercial license.</p>
+      </details>
+      <details>
+        <summary>What if I've never used CapCut before?</summary>
+        <p>Every pack includes a 2-page quick-start PDF that walks you through importing and editing. If you've ever opened Instagram, you can use CapCut.</p>
+      </details>
+      <details>
+        <summary>What if I don't like it?</summary>
+        <p>Digital goods don't support Etsy's default returns system, but I honor refund requests within 7 days of purchase — just message me. I'd rather refund than have an unhappy customer.</p>
+      </details>
+      <details>
+        <summary>Do you offer custom-branded versions?</summary>
+        <p>Yes — a custom-branded kit with your colors, fonts, and logo is available on request. Message me for pricing. (Note: custom work isn't part of the standard shop — turnaround is 5-7 business days.)</p>
+      </details>
+      <details>
+        <summary>How often do you add new templates?</summary>
+        <p>One new template drops monthly. Bundle buyers and Monthly Content Calendar subscribers get them free and delivered to their email.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- Final CTA -->
+<section class="cta-final">
+  <div class="container">
+    <h2>Try 5 hooks. Free.</h2>
+    <p>If they don't make your next listing Reel better, delete the email. That's the deal.</p>
+    <form class="form-inline" id="leadForm2">
+      <input type="email" placeholder="your@email.com" required name="email">
+      <button type="submit">Send the hooks</button>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="row">
+      <a href="#" class="logo">ReelEstate<span class="dot">.</span>Studio</a>
+      <div class="links">
+        <a href="#products">Shop</a>
+        <a href="#how">How it works</a>
+        <a href="#faq">FAQ</a>
+        <a href="mailto:hello@reelestate.studio">Contact</a>
+      </div>
+    </div>
+    <div class="fine">
+      &copy; 2026 ReelEstate Studio. Digital templates for licensed real estate agents. All sales final per Etsy digital-goods policy (refunds honored within 7 days at the seller's discretion).
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast">✓ Check your inbox in ~60 seconds</div>
+
+<script>
+  function handleForm(formId) {
+    const form = document.getElementById(formId);
+    if (!form) return;
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const toast = document.getElementById('toast');
+      toast.classList.add('show');
+      form.reset();
+      setTimeout(() => toast.classList.remove('show'), 3500);
+      // In production: replace with MailerLite API POST:
+      // fetch('https://api.mailerlite.com/api/v2/subscribers', { ... })
+    });
+  }
+  handleForm('leadForm');
+  handleForm('leadForm2');
+</script>
+
+</body>
+</html>
