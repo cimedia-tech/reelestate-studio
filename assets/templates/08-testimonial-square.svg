@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <rect width="1080" height="1080" fill="#1E3A8A"/>
+
+  <!-- giant quote mark -->
+  <text x="120" y="280" font-family="Georgia, serif" font-weight="900" font-size="380" fill="#F59E0B" opacity="0.4">"</text>
+
+  <text x="540" y="480" text-anchor="middle" font-family="Georgia, serif" font-weight="400" font-style="italic" font-size="44" fill="#FEFCF6" letter-spacing="-1">
+    <tspan x="540" dy="0">Augustus sold our home in</tspan>
+    <tspan x="540" dy="60">9 days, $40K over asking.</tspan>
+    <tspan x="540" dy="60">Don't work with anyone else.</tspan>
+  </text>
+
+  <line x1="440" y1="720" x2="640" y2="720" stroke="#F59E0B" stroke-width="2"/>
+
+  <text x="540" y="800" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="34" fill="#FEFCF6">The Hayes Family</text>
+  <text x="540" y="850" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="24" fill="#FEFCF6" opacity="0.7" letter-spacing="4">SOLD · APRIL 2026</text>
+
+  <g transform="translate(540 940)">
+    <text text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="36" fill="#F59E0B" letter-spacing="10">★★★★★</text>
+  </g>
+</svg>

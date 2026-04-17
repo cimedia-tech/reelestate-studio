@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#bg6)"/>
+
+  <!-- small brand mark top -->
+  <text x="540" y="180" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="20" fill="#F59E0B" letter-spacing="12">REELESTATE STUDIO</text>
+
+  <g transform="translate(540 850)" text-anchor="middle">
+    <text font-family="Arial, sans-serif" font-weight="400" font-size="34" fill="#FEFCF6" opacity="0.6" letter-spacing="18">COMING SOON</text>
+    <line x1="-280" y1="60" x2="280" y2="60" stroke="#F59E0B" stroke-width="1.5"/>
+
+    <text y="240" font-family="Georgia, serif" font-style="italic" font-weight="900" font-size="110" fill="#FEFCF6" letter-spacing="-3">Something</text>
+    <text y="360" font-family="Georgia, serif" font-style="italic" font-weight="900" font-size="110" fill="#F59E0B" letter-spacing="-3">beautiful.</text>
+
+    <text y="480" font-family="Arial, sans-serif" font-weight="400" font-size="26" fill="#FEFCF6" opacity="0.7" letter-spacing="4">IN THE HEIGHTS · AUSTIN</text>
+  </g>
+
+  <text x="540" y="1780" text-anchor="middle" font-family="Arial, sans-serif" font-weight="600" font-size="24" fill="#F59E0B" letter-spacing="6">DM FOR EARLY ACCESS</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <rect width="1080" height="1080" fill="#FEFCF6"/>
+
+  <rect x="0" y="0" width="1080" height="180" fill="#1E3A8A"/>
+  <text x="540" y="110" text-anchor="middle" font-family="Georgia, serif" font-weight="900" font-size="52" fill="#FEFCF6" letter-spacing="-1">Q1 Market Update</text>
+  <text x="540" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="22" fill="#F59E0B" letter-spacing="8">AUSTIN, TX · APRIL 2026</text>
+
+  <!-- 3 metrics -->
+  <g transform="translate(0 320)">
+    <g transform="translate(180 0)">
+      <text text-anchor="middle" font-family="Arial, sans-serif" font-weight="600" font-size="22" fill="#6B7280" letter-spacing="4">MEDIAN PRICE</text>
+      <text text-anchor="middle" y="80" font-family="Georgia, serif" font-weight="900" font-size="66" fill="#1E3A8A">$685K</text>
+      <text text-anchor="middle" y="130" font-family="Arial, sans-serif" font-weight="700" font-size="22" fill="#F59E0B">↑ 4.2% YoY</text>
+    </g>
+    <g transform="translate(540 0)">
+      <text text-anchor="middle" font-family="Arial, sans-serif" font-weight="600" font-size="22" fill="#6B7280" letter-spacing="4">DAYS ON MKT</text>
+      <text text-anchor="middle" y="80" font-family="Georgia, serif" font-weight="900" font-size="66" fill="#1E3A8A">24</text>
+      <text text-anchor="middle" y="130" font-family="Arial, sans-serif" font-weight="700" font-size="22" fill="#F59E0B">↓ 8 days</text>
+    </g>
+    <g transform="translate(900 0)">
+      <text text-anchor="middle" font-family="Arial, sans-serif" font-weight="600" font-size="22" fill="#6B7280" letter-spacing="4">INVENTORY</text>
+      <text text-anchor="middle" y="80" font-family="Georgia, serif" font-weight="900" font-size="66" fill="#1E3A8A">2.1mo</text>
+      <text text-anchor="middle" y="130" font-family="Arial, sans-serif" font-weight="700" font-size="22" fill="#F59E0B">↑ slightly</text>
+    </g>
+  </g>
+
+  <line x1="120" y1="620" x2="960" y2="620" stroke="#F59E0B" stroke-width="2"/>
+
+  <text x="540" y="730" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-weight="700" font-size="36" fill="#0F172A" letter-spacing="-1">
+    <tspan x="540" dy="0">"Seller's market softening —</tspan>
+    <tspan x="540" dy="50">best time to buy in 18 months."</tspan>
+  </text>
+
+  <text x="540" y="900" text-anchor="middle" font-family="Arial, sans-serif" font-weight="600" font-size="24" fill="#1E3A8A" letter-spacing="4">DM FOR YOUR NEIGHBORHOOD REPORT</text>
+  <text x="540" y="960" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="20" fill="#6B7280" letter-spacing="6">@REELESTATE.STUDIO</text>
+</svg>
